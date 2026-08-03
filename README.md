@@ -100,3 +100,17 @@ To know more about me. Read [CV](https://andy6804tw.github.io/personal)、[blog]
 </a>
 
 ![](https://hit.yhype.me/github/profile?account_id=1849174)
+
+
+好書推薦《StatQuest 圖解機器學習》
+
+最近收到書籍試閱，我覺得這本書很適合剛開始接觸 AI、機器學習的讀者，尤其推薦給想了解 AI，卻擔心數學或程式門檻太高的高中生。書中運用大量圖解，把原本看起來複雜的概念拆解得更直觀，讀起來不會有太大的壓力。
+
+如果你想先建立機器學習的基本觀念，了解模型背後到底在做什麼，而不是一開始就埋進艱深公式裡，這本書會是很不錯的入門選擇。
+
+博客來：
+
+https://www.books.com.tw/products/0011057104?loc=P_0005_012
+
+<img width="398" alt="image" src="https://github.com/user-attachments/assets/45ec6478-b07f-4ea3-a454-f37ab8d4a670" />
+
