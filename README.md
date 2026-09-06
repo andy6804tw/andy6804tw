@@ -1,3 +1,18 @@
+🎉 今天（9/6）博客來有一日限定 66 折活動！ 📚
+
+這次活動的主題書是《生成式AI規劃與應用》，限時 66 折！
+而我的書《全民瘋 AI 系列－經典機器學習》也在這次搭售優惠書單中，只要與主題書一起購買，就可以同享 66 折優惠！
+
+如果你正在學習生成式 AI，想進一步了解如何將 AI 應用在實際的規劃與工作中，或是想從經典機器學習開始，扎實建立 AI 與機器學習的基礎，這次活動正好可以一次把兩個重要領域都補起來。
+
+生成式 AI 帶我們認識現在 AI 的應用與發展，而機器學習則是理解 AI 背後核心原理的重要基礎。想一次充實自己的 AI 知識庫，別錯過今天的一日限定優惠！
+
+歡迎到博客來逛逛活動頁面，把握今天限定的 66 折優惠！
+
+🔗 主題書《生成式AI規劃與應用》：
+https://www.books.com.tw/products/0011058677
+
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/385d4855-c1c6-4586-8f8b-e2dfae9cdebf" />
 
 <a href="https://www.youtube.com/channel/UCSNPCGvMYEV-yIXAVt3FA5A" target="_blank"><img width="650px" src="https://i.imgur.com/vmRq6TO.gif" /></a>
 
