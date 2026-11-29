@@ -1,3 +1,15 @@
+今晚會跟大家分享「AI 模型真的準嗎？從外送預估看懂機器學習」，用生活中的外送案例，聊聊模型怎麼預測，以及怎麼判斷準不準。
+
+配合這次活動，**今天（11/29）一日限定六六折！** 搭配主題書《StatQuest 圖解機器學習》一起購買，我的《全民瘋 AI 系列：經典機器學習》也享有優惠。有興趣學習機器學習的朋友，可以參考看看！
+
+📚 [主題書《StatQuest 圖解機器學習》](https://www.books.com.tw/products/0011057104)  
+📘 [《全民瘋 AI 系列：經典機器學習》](https://www.books.com.tw/products/0011013791)
+
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/1ea8ceb5-2814-4da0-aef8-00fa61dcef05" />
+
+
+
+
 <a href="https://www.youtube.com/channel/UCSNPCGvMYEV-yIXAVt3FA5A" target="_blank"><img width="650px" src="https://i.imgur.com/vmRq6TO.gif" /></a>
 
 👋  I'm a Full Stack Engineer and Research Scientist from Taiwan. Currently working as AI Engineer. My research interests are in artificial intelligence、intelligent agent、fuzzy inference system、brain-computer interface、computer vision and deep learning.
@@ -62,6 +74,7 @@ To know more about me. Read [CV](https://andy6804tw.github.io/personal)、[blog]
 ### 近期演講資訊
 | 日期        | 地點            | 主題                            | 報名連結    |
 |-------------|-----------------|---------------------------------|-------------|
+| 2026-11-29 | 線上直播 | 《AI 模型真的準嗎？從外送預估看懂機器學習》 | [參加直播](https://teams.microsoft.com/meet/428471713581681?p=PkTqhpr6JJgIoYb0mv)|
 |2025-12-14|線上直播|《新手如何快速打造客服機器人》 預計會是在19:55~20:15| 我會在洪老師的講座中間串場20分鐘的短講哦！ |
 |2025-03-08|線上直播|《ML 雷區拆解攻略》 機器學習專案踩過的坑| [觀看回放](https://www.youtube.com/live/ANj-Yt-wUBU?si=7P_SOInrFA1agFp4&t=693)|
 | 2024-12-11  | iThome線上首播 | 全民必懂的AI通識課 | [觀看回放](https://itplus.ithome.com.tw/webinar-page/242) |
