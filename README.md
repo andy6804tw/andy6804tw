@@ -1,14 +1,3 @@
-今晚會跟大家分享「AI 模型真的準嗎？從外送預估看懂機器學習」，用生活中的外送案例，聊聊模型怎麼預測，以及怎麼判斷準不準。
-
-配合這次活動，**今天（11/29）一日限定六六折！** 搭配主題書《StatQuest 圖解機器學習》一起購買，我的《全民瘋 AI 系列：經典機器學習》也享有優惠。有興趣學習機器學習的朋友，可以參考看看！
-
-📚 [主題書《StatQuest 圖解機器學習》](https://www.books.com.tw/products/0011057104)  
-📘 [《全民瘋 AI 系列：經典機器學習》](https://www.books.com.tw/products/0011013791)
-
-<img width="650" alt="image" src="https://github.com/user-attachments/assets/1ea8ceb5-2814-4da0-aef8-00fa61dcef05" />
-
-
-
 
 <a href="https://www.youtube.com/channel/UCSNPCGvMYEV-yIXAVt3FA5A" target="_blank"><img width="650px" src="https://i.imgur.com/vmRq6TO.gif" /></a>
 
